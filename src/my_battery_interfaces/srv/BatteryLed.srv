@@ -1,0 +1,4 @@
+int16 lednumber
+bool power
+---
+bool status
